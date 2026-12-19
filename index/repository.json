@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-19",
   "libraries": [
     {
       "name": "mold",
@@ -309,6 +309,15 @@
         "ai",
         "model",
         "local-model"
+      ],
+      "author": "Bit Developers"
+    },
+    {
+      "name": "mwren",
+      "target": "https://github.com/bit-io/mwren",
+      "description": "High-level, safe bit.io bindings for the Wren scripting language with ergonomic type conversions, derive macros, and async fiber support.",
+      "tags": [
+        "wren"
       ],
       "author": "Bit Developers"
     }
