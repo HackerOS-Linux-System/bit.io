@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-23",
   "libraries": [
     {
       "name": "mold",
@@ -317,9 +317,21 @@
       "target": "https://github.com/bit-io/mwren",
       "description": "High-level, safe bit.io bindings for the Wren scripting language with ergonomic type conversions, derive macros, and async fiber support.",
       "tags": [
-        "wren"
+        "wren",
+        "embedding"
       ],
       "author": "Bit Developers"
+    },
+    {
+      "name": "embedded-hl",
+      "target": "https://github.com/HackerOS-Linux-System/Hacker-Lang/tree/main/embedded-hl",
+      "description": "Embedding Hacker Lang for the bit.io ecosystem.",
+      "tags": [
+        "hacker-lang",
+        "embedded",
+        "embedding"
+      ],
+      "author": "HackerOS Team"
     }
   ]
 }
